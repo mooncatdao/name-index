@@ -9,4 +9,3 @@ dist/
 .tmp/
 *.log
 .DS_Store
-AGENTS.md
