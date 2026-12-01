@@ -12,11 +12,11 @@ It tracks canonical on-chain naming events, derives current names, maintains pro
 
 ## Before you start: sync with `main`
 
-`main` changes often without any pull request. A GitHub Actions workflow (`.github/workflows/publish-naming-events.yml`) pushes data commits to `main` when a naming webhook arrives and on a 6-hour schedule, and a maintainer can also run it by hand.
+`main` changes often without any pull request. A GitHub Actions workflow (`.github/workflows/publish-naming-events.yml`) pushes data commits to `main` when naming data changes. It runs when a naming webhook arrives and on a 6-hour schedule, and a maintainer can also run it by hand.
 
 - Run `git fetch origin` and start your branch from the latest `origin/main`.
-- Fetch again and rebase onto `origin/main` before you open a pull request, and again before any later push. Check this even if your branch is only hours old.
-- If the rebase conflicts in a generated artifact, do not hand-merge JSON. Resolve the source change, rebase, then regenerate the artifact with its script and run the validators.
+- Fetch again and update your branch from `origin/main` before you open a pull request. Check this even if your branch is only hours old. If `main` moves while your pull request is open, update the branch the way the maintainer asks (rebase or merge) rather than rewriting history on your own.
+- If an update conflicts in a generated artifact, do not hand-merge JSON. Resolve the source change, take either side of the generated file so the update can finish, then regenerate the artifact with its script, commit the result, and run the validators.
 - Keep unrelated data commits out of your pull request.
 - If your change regenerates artifacts, note in the pull request which `origin/main` commit you generated against.
 
@@ -31,8 +31,8 @@ It tracks canonical on-chain naming events, derives current names, maintains pro
 
 ### Git and pull requests
 
-- Make changes on a branch and open a pull request. **Never push directly to `main`**, and do not merge your own pull request. A maintainer reviews and merges. A merge publishes data that downstream apps read.
-- Do not trigger workflows, repository dispatches, webhooks, deployments, or publishing.
+- Make changes on a branch and open a pull request. **Never push directly to `main`**, and do not merge your own pull request. A maintainer reviews and merges. Merged changes to generated data reach downstream apps that read this repository.
+- Do not trigger workflows, repository dispatches, webhooks, deployments, or publishing unless a maintainer explicitly authorizes it.
 - Do not change Git remotes or repository settings.
 - If a task or maintainer limits what you may do in Git, follow that limit over this file.
 - In the pull request description, give a summary, the files changed and why, any behavioural or schema change, the validation commands you ran with their results, anything skipped or failing and why, and open concerns. If AI tools wrote or reviewed part of the change, say so.
@@ -101,7 +101,7 @@ Without explicit maintainer authorization:
 - Do not change GitHub Actions publishing behaviour.
 - Do not add paid external services or new credentials.
 
-Installing dependencies locally with `npm ci` or `npm install` is fine. Prefer deterministic, offline tests and validation against existing repository data. Do not run network-dependent commands just to refresh data while working on an unrelated change.
+Installing dependencies locally with `npm ci` or `npm install` is fine when necessary. Prefer deterministic, offline tests and validation against existing repository data. Do not run network-dependent commands just to refresh data while working on an unrelated change.
 
 ## Implementation and testing
 
