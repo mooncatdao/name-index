@@ -3,13 +3,13 @@
   "source": "data/events.jsonl",
   "metric": "successful-nonblank-namings",
   "granularity": "month",
-  "generatedFromEventCount": 23266,
-  "includedEventCount": 1263,
+  "generatedFromEventCount": 23267,
+  "includedEventCount": 1264,
   "excludedBlankCount": 22003,
   "excludedRemovedCount": 0,
   "missingTimestampCount": 0,
   "firstMonth": "2017-08",
-  "lastMonth": "2026-11",
+  "lastMonth": "2026-12",
   "monthly": [
     {
       "month": "2017-08",
@@ -458,6 +458,10 @@
     {
       "month": "2026-11",
       "count": 12
+    },
+    {
+      "month": "2026-12",
+      "count": 1
     }
   ]
 }

@@ -19439,6 +19439,22 @@
     "namedYear": 2024,
     "text": "The Professor"
   },
+  "0x00f4831244": {
+    "catId": "0x00f4831244",
+    "rescueOrder": 18929,
+    "namedOrder": 1264,
+    "eventId": "0x3c41770d0d241c1fff0559320603b008d80e41ed3e46dd0b921f6b95025175b9:448",
+    "blockNumber": 26561047,
+    "transactionHash": "0x3c41770d0d241c1fff0559320603b008d80e41ed3e46dd0b921f6b95025175b9",
+    "namer": "0xdb144962F8A6a92be74b30007DCf4e078B787a95",
+    "logIndex": 448,
+    "transactionIndex": 20,
+    "nameRaw": "0x243134352e303300000000000000000000000000000000000000000000000000",
+    "status": "text",
+    "blockTimestamp": 1796438495,
+    "namedYear": 2026,
+    "text": "$145.03"
+  },
   "0x00f4f462d5": {
     "catId": "0x00f4f462d5",
     "rescueOrder": 1087,

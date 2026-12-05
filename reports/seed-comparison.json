@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "canonicalSource": "data/current-names.json",
   "seedSource": "data/seed/current-names.json",
-  "canonicalCount": 1263,
+  "canonicalCount": 1264,
   "seedCount": 1225,
   "counts": {
     "exactMatches": 1225,
-    "canonicalOnly": 38,
+    "canonicalOnly": 39,
     "seedOnly": 0,
     "mismatches": 0
   },
@@ -37145,6 +37145,20 @@
         "nameRaw": "0x204d6f6f6e43617420426f740a00000000000000000000000000000000000000",
         "status": "text",
         "text": " MoonCat Bot\n"
+      }
+    },
+    "0x00f4831244@18929": {
+      "canonical": {
+        "catId": "0x00f4831244",
+        "rescueOrder": 18929,
+        "eventId": "0x3c41770d0d241c1fff0559320603b008d80e41ed3e46dd0b921f6b95025175b9:448",
+        "blockNumber": 26561047,
+        "transactionHash": "0x3c41770d0d241c1fff0559320603b008d80e41ed3e46dd0b921f6b95025175b9",
+        "logIndex": 448,
+        "transactionIndex": 20,
+        "nameRaw": "0x243134352e303300000000000000000000000000000000000000000000000000",
+        "status": "text",
+        "text": "$145.03"
       }
     },
     "0x00593a0ff9@19547": {
