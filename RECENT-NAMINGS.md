@@ -4,6 +4,7 @@ Latest successful nonblank naming events, newest first. Provisional rows may dis
 
 | UTC time | Name | MoonCat | Status | Namer | Transaction |
 | --- | --- | --- | --- | --- | --- |
+| — | $145.03 | CatID 0x00f4831244 · rescue order 18929 | Provisional | — | [0x3c41…75b9](https://etherscan.io/tx/0x3c41770d0d241c1fff0559320603b008d80e41ed3e46dd0b921f6b95025175b9) |
 | 2026-11-28 10:23:47 UTC | Viridia | CatID 0x001f7ead90 · rescue order 1673 | Finalized | [0x0fd2…9b62](https://etherscan.io/address/0x0fd2B7534B1601a60B1026b4be1865B39BF29b62) | [0x80cb…dcb0](https://etherscan.io/tx/0x80cb3bbf34d6a497993811ca37acdcfb46a9d5b2c2baff8d3398259d519edcb0) |
 | 2026-11-25 07:50:11 UTC | Zombix | CatID 0x00c216b53a · rescue order 2732 | Finalized | [0xb4C6…8Cb2](https://etherscan.io/address/0xb4C6Cf361CE4c7D39E3118E3B44FB1384d078Cb2) | [0x7718…cfce](https://etherscan.io/tx/0x7718886ec95e9a30c771291a174928806543ea2a398466752c5e4a990c9ecfce) |
 | 2026-11-23 03:44:47 UTC | Taffy Tiger | CatID 0x0004bd35da · rescue order 18421 | Finalized | [0x0fd2…9b62](https://etherscan.io/address/0x0fd2B7534B1601a60B1026b4be1865B39BF29b62) | [0x05ce…9a08](https://etherscan.io/tx/0x05ce7e71544f60601f5994c3e52f930f0ca634b46de436b415aa2c46b6119a08) |
@@ -103,4 +104,3 @@ Latest successful nonblank naming events, newest first. Provisional rows may dis
 | 2026-02-13 08:48:59 UTC | Minou El Gato De LaCrypt | CatID 0x0047abd0b4 · rescue order 12080 | Finalized | [0x8115…4Ba3](https://etherscan.io/address/0x8115949804c22E03C95349A67c038c55730A4Ba3) | [0xb3e6…c692](https://etherscan.io/tx/0xb3e6434e4550ff06e2e43f7d9a1e86b0940d2b309e58ccdcd48ed5371471c692) |
 | 2026-02-12 10:55:47 UTC | @a16z | CatID 0x002339ab99 · rescue order 10009 | Finalized | [0x1189…3a76](https://etherscan.io/address/0x1189f4016460543Ac15Cfb71b393c08682073a76) | [0x0b6b…518c](https://etherscan.io/tx/0x0b6b7ff4100c25038fec65718f9fd8a206819a2d7a36b572b6713cb6b62a518c) |
 | 2026-02-12 05:25:23 UTC | Valentines | CatID 0x00de6377db · rescue order 11935 | Finalized | [0x2Bde…c018](https://etherscan.io/address/0x2Bde15dFbc4CAB612F8288B9e2Acd8f6298Ac018) | [0x4b1b…9852](https://etherscan.io/tx/0x4b1bcba87c37a80b212410388d28b80d4903f310044b30d0067fd6831a639852) |
-| 2026-02-11 21:26:59 UTC | Dimethyltryptamine | CatID 0x001f4050a5 · rescue order 18841 | Finalized | [0x2Bde…c018](https://etherscan.io/address/0x2Bde15dFbc4CAB612F8288B9e2Acd8f6298Ac018) | [0xa0ad…3442](https://etherscan.io/tx/0xa0ad96800becae4620f38c39d9312f08931df6fcd97f7eec201b1f4965263442) |
