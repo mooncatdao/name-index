@@ -1,24 +1,5 @@
 {
   "schemaVersion": 1,
   "status": "provisional",
-  "events": {
-    "0x29e8f3c4270271271cfde15b848046ef3a7fb495c3ae916878dddc518cefb902:1022": {
-      "status": "provisional",
-      "event": {
-        "blockNumber": 26667020,
-        "catId": "0x00f2437f71",
-        "eventId": "0x29e8f3c4270271271cfde15b848046ef3a7fb495c3ae916878dddc518cefb902:1022",
-        "logIndex": 1022,
-        "nameRaw": "0x44657764726f7000000000000000000000000000000000000000000000000000",
-        "removed": false,
-        "transactionHash": "0x29e8f3c4270271271cfde15b848046ef3a7fb495c3ae916878dddc518cefb902",
-        "transactionIndex": 231,
-        "decoded": {
-          "rawName": "0x44657764726f7000000000000000000000000000000000000000000000000000",
-          "status": "text",
-          "text": "Dewdrop"
-        }
-      }
-    }
-  }
+  "events": {}
 }

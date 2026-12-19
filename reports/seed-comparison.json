@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "canonicalSource": "data/current-names.json",
   "seedSource": "data/seed/current-names.json",
-  "canonicalCount": 1264,
+  "canonicalCount": 1265,
   "seedCount": 1225,
   "counts": {
     "exactMatches": 1225,
-    "canonicalOnly": 39,
+    "canonicalOnly": 40,
     "seedOnly": 0,
     "mismatches": 0
   },
@@ -37229,6 +37229,20 @@
         "nameRaw": "0x496e2048656c6c2049204275726e000000000000000000000000000000000000",
         "status": "text",
         "text": "In Hell I Burn"
+      }
+    },
+    "0x00f2437f71@23538": {
+      "canonical": {
+        "catId": "0x00f2437f71",
+        "rescueOrder": 23538,
+        "eventId": "0x29e8f3c4270271271cfde15b848046ef3a7fb495c3ae916878dddc518cefb902:1022",
+        "blockNumber": 26667020,
+        "transactionHash": "0x29e8f3c4270271271cfde15b848046ef3a7fb495c3ae916878dddc518cefb902",
+        "logIndex": 1022,
+        "transactionIndex": 231,
+        "nameRaw": "0x44657764726f7000000000000000000000000000000000000000000000000000",
+        "status": "text",
+        "text": "Dewdrop"
       }
     },
     "0x006dc5001d@23648": {

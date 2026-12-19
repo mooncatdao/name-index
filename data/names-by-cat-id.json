@@ -19327,6 +19327,22 @@
     "namedYear": 2021,
     "text": "Serenity"
   },
+  "0x00f2437f71": {
+    "catId": "0x00f2437f71",
+    "rescueOrder": 23538,
+    "namedOrder": 1265,
+    "eventId": "0x29e8f3c4270271271cfde15b848046ef3a7fb495c3ae916878dddc518cefb902:1022",
+    "blockNumber": 26667020,
+    "transactionHash": "0x29e8f3c4270271271cfde15b848046ef3a7fb495c3ae916878dddc518cefb902",
+    "namer": "0x0fd2B7534B1601a60B1026b4be1865B39BF29b62",
+    "logIndex": 1022,
+    "transactionIndex": 231,
+    "nameRaw": "0x44657764726f7000000000000000000000000000000000000000000000000000",
+    "status": "text",
+    "blockTimestamp": 1797714707,
+    "namedYear": 2026,
+    "text": "Dewdrop"
+  },
   "0x00f24fa124": {
     "catId": "0x00f24fa124",
     "rescueOrder": 11927,
