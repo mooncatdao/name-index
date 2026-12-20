@@ -4,8 +4,8 @@
   "contractAddress": "0x60cd862c9C687A9dE49aecdC3A99b74A4fc54aB6",
   "namingStartBlock": 4140409,
   "moonCatCount": 25440,
-  "eventCount": 35268,
-  "blankEventCount": 34003,
+  "eventCount": 37268,
+  "blankEventCount": 36003,
   "removedEventCount": 0,
   "namedCatCount": 1265,
   "source": "data/events.jsonl"
