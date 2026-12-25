@@ -1,24 +1,5 @@
 {
   "schemaVersion": 1,
   "status": "provisional",
-  "events": {
-    "0xc2ea0404383f6b3a035904d6e275768014c3684ed9a44954148a8a9a7787a492:1199": {
-      "status": "provisional",
-      "event": {
-        "blockNumber": 26706326,
-        "catId": "0x001eeb26b7",
-        "eventId": "0xc2ea0404383f6b3a035904d6e275768014c3684ed9a44954148a8a9a7787a492:1199",
-        "logIndex": 1199,
-        "nameRaw": "0x52617a7a6d6174617a7a00000000000000000000000000000000000000000000",
-        "removed": false,
-        "transactionHash": "0xc2ea0404383f6b3a035904d6e275768014c3684ed9a44954148a8a9a7787a492",
-        "transactionIndex": 227,
-        "decoded": {
-          "rawName": "0x52617a7a6d6174617a7a00000000000000000000000000000000000000000000",
-          "status": "text",
-          "text": "Razzmatazz"
-        }
-      }
-    }
-  }
+  "events": {}
 }

@@ -16123,12 +16123,14 @@
     "eventId": "0xc2ea0404383f6b3a035904d6e275768014c3684ed9a44954148a8a9a7787a492:1199",
     "blockNumber": 26706326,
     "transactionHash": "0xc2ea0404383f6b3a035904d6e275768014c3684ed9a44954148a8a9a7787a492",
+    "namer": "0x0fd2B7534B1601a60B1026b4be1865B39BF29b62",
     "logIndex": 1199,
     "transactionIndex": 227,
     "nameRaw": "0x52617a7a6d6174617a7a00000000000000000000000000000000000000000000",
     "status": "text",
-    "text": "Razzmatazz",
-    "provisional": true
+    "blockTimestamp": 1798188971,
+    "namedYear": 2026,
+    "text": "Razzmatazz"
   },
   {
     "catId": "0x003f9eaa6f",

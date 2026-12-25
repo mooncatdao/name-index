@@ -4,7 +4,7 @@ Latest successful nonblank naming events, newest first. Provisional rows may dis
 
 | UTC time | Name | MoonCat | Status | Namer | Transaction |
 | --- | --- | --- | --- | --- | --- |
-| — | Razzmatazz | CatID 0x001eeb26b7 · rescue order 18869 | Provisional | — | [0xc2ea…a492](https://etherscan.io/tx/0xc2ea0404383f6b3a035904d6e275768014c3684ed9a44954148a8a9a7787a492) |
+| 2026-12-25 08:56:11 UTC | Razzmatazz | CatID 0x001eeb26b7 · rescue order 18869 | Finalized | [0x0fd2…9b62](https://etherscan.io/address/0x0fd2B7534B1601a60B1026b4be1865B39BF29b62) | [0xc2ea…a492](https://etherscan.io/tx/0xc2ea0404383f6b3a035904d6e275768014c3684ed9a44954148a8a9a7787a492) |
 | 2026-12-19 21:11:47 UTC | Dewdrop | CatID 0x00f2437f71 · rescue order 23538 | Finalized | [0x0fd2…9b62](https://etherscan.io/address/0x0fd2B7534B1601a60B1026b4be1865B39BF29b62) | [0x29e8…b902](https://etherscan.io/tx/0x29e8f3c4270271271cfde15b848046ef3a7fb495c3ae916878dddc518cefb902) |
 | 2026-12-05 02:41:35 UTC | $145.03 | CatID 0x00f4831244 · rescue order 18929 | Finalized | [0xdb14…7a95](https://etherscan.io/address/0xdb144962F8A6a92be74b30007DCf4e078B787a95) | [0x3c41…75b9](https://etherscan.io/tx/0x3c41770d0d241c1fff0559320603b008d80e41ed3e46dd0b921f6b95025175b9) |
 | 2026-11-28 10:23:47 UTC | Viridia | CatID 0x001f7ead90 · rescue order 1673 | Finalized | [0x0fd2…9b62](https://etherscan.io/address/0x0fd2B7534B1601a60B1026b4be1865B39BF29b62) | [0x80cb…dcb0](https://etherscan.io/tx/0x80cb3bbf34d6a497993811ca37acdcfb46a9d5b2c2baff8d3398259d519edcb0) |

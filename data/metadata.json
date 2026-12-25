@@ -4,9 +4,9 @@
   "contractAddress": "0x60cd862c9C687A9dE49aecdC3A99b74A4fc54aB6",
   "namingStartBlock": 4140409,
   "moonCatCount": 25440,
-  "eventCount": 39268,
+  "eventCount": 39269,
   "blankEventCount": 38003,
   "removedEventCount": 0,
-  "namedCatCount": 1265,
+  "namedCatCount": 1266,
   "source": "data/events.jsonl"
 }

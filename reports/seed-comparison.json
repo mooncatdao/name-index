@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "canonicalSource": "data/current-names.json",
   "seedSource": "data/seed/current-names.json",
-  "canonicalCount": 1265,
+  "canonicalCount": 1266,
   "seedCount": 1225,
   "counts": {
     "exactMatches": 1225,
-    "canonicalOnly": 40,
+    "canonicalOnly": 41,
     "seedOnly": 0,
     "mismatches": 0
   },
@@ -37145,6 +37145,20 @@
         "nameRaw": "0x204d6f6f6e43617420426f740a00000000000000000000000000000000000000",
         "status": "text",
         "text": " MoonCat Bot\n"
+      }
+    },
+    "0x001eeb26b7@18869": {
+      "canonical": {
+        "catId": "0x001eeb26b7",
+        "rescueOrder": 18869,
+        "eventId": "0xc2ea0404383f6b3a035904d6e275768014c3684ed9a44954148a8a9a7787a492:1199",
+        "blockNumber": 26706326,
+        "transactionHash": "0xc2ea0404383f6b3a035904d6e275768014c3684ed9a44954148a8a9a7787a492",
+        "logIndex": 1199,
+        "transactionIndex": 227,
+        "nameRaw": "0x52617a7a6d6174617a7a00000000000000000000000000000000000000000000",
+        "status": "text",
+        "text": "Razzmatazz"
       }
     },
     "0x00f4831244@18929": {
